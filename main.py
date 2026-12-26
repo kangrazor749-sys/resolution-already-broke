@@ -22,4 +22,4 @@ def main() -> None:
 if __name__ == "__main__":
     main()
 
-# Entry: an ironic broken resolution — spending on a budgeting app, a planner, and snacks to launch a frugal era.
+# Entry: an ironic broken resolution — spending on a budgeting app, a planner, and snacks to launch a frugal season.
